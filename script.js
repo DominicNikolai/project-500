@@ -5,7 +5,6 @@ gsap.registerPlugin(Draggable);
 
 const config = {
   theme: 'system',
-  // base: 0.05,
   tile: 10,
   size: 1,
   offset: 3,
@@ -196,6 +195,7 @@ const d = Draggable.create(tweakClass, {
   allowEventDefault: true,
   trigger: tweakClass + ' button.tp-rotv_b'
 });
+
 document.querySelector(tweakClass).addEventListener('dblclick', () => {
   gsap.to(tweakClass, {
     x: `+=${d[0].x * -1}`,
