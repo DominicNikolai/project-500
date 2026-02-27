@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -10,17 +10,14 @@
     <script type="module" src="script.js"></script>
   </head>
   <body>
-<main>
-  <div class="wrapper">
-      <article class="border">
-        <img
-          src="https://avatars.githubusercontent.com/u/169840036"
-          alt=""
-        />
-      </article>
-  </div>
+    <main>
+      <div class="wrapper">
+        <article class="border">
+          <img src="https://avatars.githubusercontent.com/u/169840036" alt="" />
+        </article>
+      </div>
       <span class="arrow arrow--instruction">
-        <span>pixelated image<br/>(change config above)</span>
+        <span>pixelated image<br />(change config above)</span>
         <svg viewBox="0 0 122 97" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path
             fill-rule="evenodd"
@@ -33,24 +30,22 @@
     </main>
     <svg class="sr-only" xmlns="http://www.w3.org/2000/svg">
       <defs>
-       
         <filter id="tiled">
           <!-- Create a flood fill (dimensions define the base tile) -->
           <feFlood x="0" y="0" width="1" height="1" flood-color="white" />
-          
+
           <!-- Set tile size (adjust width/height for mosaic granularity) -->
           <feComposite width="10" height="10" operator="over" />
-          
+
           <!-- Repeat tile across entire area -->
           <feTile result="a" />
-          
+
           <!-- Cut source graphic into tiles -->
           <feComposite in="SourceGraphic" in2="a" operator="in" />
-          
+
           <feMorphology operator="dilate" radius="5" />
         </filter>
       </defs>
     </svg>
-    
   </body>
 </html>
